@@ -42,3 +42,4 @@ def home(request):
     else:
         form = UploadImageForm()
     return render(request, 'cartoonify_app/index.html', {'form': form})
+
